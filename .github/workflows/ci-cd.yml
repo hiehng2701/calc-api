@@ -38,7 +38,7 @@ jobs:
       image_uri: ${{ steps.meta.outputs.image_uri }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Tạo tên Image và Tag
         id: meta
